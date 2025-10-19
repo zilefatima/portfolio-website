@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIo</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+    
+   <nav class="navbar">
+  <div class="logo">Portfolio</div>
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  <ul id="navLinks">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="project.html">Project</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+    <div class="profile">
+        <img src="c:\Users\DELL\Downloads\c17b760c-f62c-49ea-a1af-200d5fc1f6d5.jpg" alt="image">
+    </div>
+
+    <div class="main">
+        <h1 class="introduce">Hello It's Me</h1>
+        <h1 class="name">Zil e Fatima</h1>
+        <h2>I m a <span class="better">Web Development</span></h2>
+        <p class="paragraph">I love building modern and user-friendly websites.<br>
+           Passionate about design, coding, and problem solving.<br>
+           Always learning and exploring new technologies.</p>
+        <div class="btn-sci">
+            <a href="https://www.canva.com/design/DAGfEBUhFsA/cxkgekOrOH-qo-yIi1b0eA/edit?utm_content=DAGfEBUhFsA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" class="btn">Download CV</a>
+            <div class="sci">
+                <a href="https://github.com/zilefatima"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/zilefatima/"><i class='bx bxl-linkedin'></i></a>
+                <a href="a"><i class='bx bxl-twitter'></i></a>
+                <a href="https://youtube.com/@zilefatima-d8w?si=xUAxx1VP7d-kGd06"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <script src="script.js"></script>
+    <script>
+  if (!localStorage.getItem("welcomeOnce")) {
+    alert("Welcome to my portfolio!");
+    localStorage.setItem("welcomeOnce", "true");
+  }
+</script>
+    
+</body>
+</html>
